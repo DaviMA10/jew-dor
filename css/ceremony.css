@@ -1,0 +1,42 @@
+
+.fullscreen-ceremony {
+    position: fixed !important;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background: #000;
+    z-index: 9999;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.fullscreen-ceremony.active { display: flex !important; }
+
+.ceremony-controls { position: absolute; top: 20px; }
+.ceremony-stage { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; position: relative; }
+.ceremony-stage h2 { font-size: 4rem; text-transform: uppercase; margin-bottom: 20px; text-shadow: 0 0 20px rgba(212,175,55,0.5); }
+.ceremony-desc { font-size: 1.5rem; font-style: italic; color: #aaa; max-width: 800px; }
+
+.winner-card {
+    background: rgba(20,20,20,0.9);
+    border: 2px solid var(--gold);
+    border-radius: 12px;
+    padding: 40px;
+    margin-top: 40px;
+    box-shadow: 0 0 50px rgba(212,175,55,0.3);
+    text-align: center;
+}
+.winner-card img { width: 300px; height: 300px; object-fit: cover; border-radius: 50%; border: 4px solid var(--gold); margin-bottom: 20px; }
+.winner-card h1 { font-size: 3rem; margin-bottom: 10px; }
+
+.ceremony-nav { position: absolute; bottom: 30px; display: flex; gap: 20px; }
+
+.fade-in { animation: fadeInAward 1.5s ease-out forwards; }
+@keyframes fadeInAward { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } }
+
+/* Confetti particles */
+.particle {
+    position: absolute;
+    width: 10px; height: 10px;
+    background: var(--gold);
+    opacity: 0;
+}

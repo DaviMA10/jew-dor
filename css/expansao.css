@@ -1,0 +1,24 @@
+
+.eyebrow{display:block;color:var(--gold);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+.muted{color:#999}.winner-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:25px 0}
+.winners-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.winner-museum-card{display:flex;min-height:180px;background:linear-gradient(135deg,#1c1c1c,#090909);border:1px solid #4b4021;border-radius:10px;overflow:hidden;box-shadow:0 12px 30px #0008}
+.winner-museum-card.main-winner{grid-column:1/-1;border:1px solid var(--gold);background:radial-gradient(circle at 20% 50%,#493714,#111 60%);min-height:270px}
+.winner-photo{width:42%;min-width:115px;background:#222}.winner-photo img{width:100%;height:100%;object-fit:cover;min-height:180px}
+.winner-copy{padding:20px;align-self:center}.winner-copy h3{font:700 1.5rem Cinzel,serif;color:#fff;margin:6px 0}.main-winner .winner-copy h3{font-size:2.2rem}.winner-seal{display:inline-block;color:#111;background:var(--gold-gradient);padding:5px 12px;font-size:.65rem;font-weight:900;letter-spacing:.16em;margin-top:12px}
+.pending{opacity:.72;border-style:dashed}.trophy-placeholder{font-size:3rem;padding:25px;align-self:center}
+.trophies-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}.trophy-card{padding:24px 15px;text-align:center;background:linear-gradient(150deg,#222,#0c0c0c);border:1px solid #51421d;border-radius:9px}.trophy-icon{font-size:2.8rem;filter:drop-shadow(0 0 12px #d4af3770)}.trophy-card h3{font:700 1rem Cinzel,serif;color:var(--gold);margin:10px 0}.trophy-card p{color:#eee}.trophy-card small{color:#888;letter-spacing:.12em}
+.club-feature{padding:35px;margin:25px 0;border:1px solid var(--club-color);border-left:5px solid var(--club-color);border-radius:12px;background:linear-gradient(120deg,color-mix(in srgb,var(--club-color) 20%,#111),#090909 65%)}.club-feature h2{font:900 2.4rem Cinzel,serif;color:#fff}.club-crest{width:100px;height:100px;border:2px solid var(--club-color);border-radius:50%;display:grid;place-items:center;font-size:3rem;margin-bottom:20px;background:#090909}.club-crest img{width:100%;height:100%;object-fit:contain;border-radius:50%}.club-feature h3{color:var(--gold);font:700 1.15rem Cinzel,serif;margin-top:25px}.club-feature p{max-width:850px;margin:10px 0}.club-meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px;color:var(--gold)}
+.rivalry-hero{display:grid;grid-template-columns:1fr auto 1fr;gap:25px;align-items:center;text-align:center;padding:35px 15px;background:linear-gradient(90deg,#32131a,#111 50%,#10243a);border:1px solid #5b4b25;border-radius:12px}.rivalry-hero h2{font:900 2.5rem Cinzel,serif;color:#fff}.rivalry-hero strong{color:var(--gold);letter-spacing:.15em}.rivalry-hero small{color:#aaa;letter-spacing:.2em}.versus{font:900 2.5rem Cinzel,serif;color:var(--gold)}.rivalry-story{max-width:900px;margin:35px auto;text-align:center;font-size:1.1rem}.comparison-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.comparison-grid>div{padding:25px;text-align:center;background:#171717;border:1px solid #393939;border-radius:8px}.comparison-grid h3{color:var(--gold);font:700 1.2rem Cinzel,serif}.comparison-grid strong{font-size:2rem;color:#fff}
+.profile-modal{display:flex;gap:25px;align-items:flex-start;flex-wrap:wrap}.profile-modal img{width:220px;height:240px;object-fit:cover;border:2px solid var(--gold);border-radius:8px}.gallery-photo{background:#161616;border:1px solid #333;border-radius:8px;overflow:hidden}.gallery-photo img{width:100%;height:230px;object-fit:cover;cursor:zoom-in}.gallery-photo figcaption{padding:12px}.gallery-photo small{display:block;color:var(--gold)}
+#form-clube label{display:block;color:var(--gold);margin:10px 0 4px}
+@media(max-width:700px){.rivalry-hero{grid-template-columns:1fr}.versus{font-size:1.5rem}.winner-museum-card.main-winner{grid-column:auto}.main-winner .winner-copy h3{font-size:1.5rem}.club-feature{padding:22px}.comparison-grid{grid-template-columns:1fr}}
+
+/* Retrato pequeno para identificar cada jogador no ranking Jew de Ouro. */
+.ranking-avatar{width:48px;height:48px;object-fit:cover;border-radius:50%;border:1px solid var(--gold);flex:0 0 48px}
+.ranking-item{display:flex;align-items:center;gap:14px}
+@media(max-width:520px){.ranking-avatar{width:40px;height:40px;flex-basis:40px}.ranking-item{gap:9px}}
+
+/* Miniatura do campeão dentro do card público de cada categoria. */
+.category-winner-mini{display:flex;align-items:center;gap:10px;margin-top:10px}
+.category-winner-mini img{width:42px;height:42px;object-fit:cover;border-radius:50%;border:1px solid var(--gold)}

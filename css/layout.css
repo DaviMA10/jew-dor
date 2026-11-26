@@ -1,0 +1,191 @@
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(5, 5, 5, 0.95);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+.nav-brand { font-size: 1.5rem; font-weight: 900; }
+.nav-links { display: flex; gap: 20px; }
+.nav-links a {
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+.nav-links a:hover, .nav-links a.active { color: var(--gold); }
+#mobile-menu-btn { display: none; background: none; border: none; color: var(--gold); font-size: 1.5rem; cursor: pointer; }
+
+/* Main App Area */
+#app-content { margin-top: 60px; min-height: calc(100vh - 120px); }
+.view { display: none; animation: fadeIn 0.5s ease-in-out; }
+.view.active { display: block; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(circle at 50% 30%, #2a2108 0%, #0a0a0a 70%);
+}
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle, rgba(5,5,5,0.4) 0%, rgba(5,5,5,0.9) 100%);
+}
+.hero-content { position: relative; z-index: 1; }
+.hero h1 { font-size: 5rem; margin-bottom: 10px; }
+.hero .tagline { font-size: 1.5rem; font-weight: 300; margin-bottom: 30px; letter-spacing: 2px; }
+
+/* Countdown */
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.countdown div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.countdown span { font-size: 3rem; font-family: 'Cinzel', serif; font-weight: bold; color: var(--gold-light); }
+.countdown small { text-transform: uppercase; letter-spacing: 1px; font-size: 0.8rem; }
+
+/* Grids */
+.home-grid, .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.home-card {
+    background: var(--dark-gray);
+    padding: 40px 20px;
+    text-align: center;
+    border: 1px solid var(--gray);
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+.home-card:hover { transform: translateY(-10px); border-color: var(--gold); }
+.home-card h3 { font-family: 'Cinzel', serif; color: var(--gold); margin-bottom: 15px; font-size: 1.5rem; }
+
+/* Cards (Participantes/Categorias) */
+.card {
+    background: var(--dark-gray);
+    border: 1px solid var(--gray);
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.card:hover { border-color: var(--gold); transform: scale(1.02); box-shadow: 0 10px 20px rgba(0,0,0,0.5); }
+.card-img {
+    width: 100%;
+    height: 350px;
+    background: #222;
+    object-fit: cover;
+    border-bottom: 2px solid var(--gold);
+}
+.card-body { padding: 20px; text-align: center; }
+.card-title { font-family: 'Cinzel', serif; font-size: 1.2rem; color: var(--white); margin-bottom: 5px; }
+.card-subtitle { font-size: 0.9rem; color: var(--gold); font-weight: 600; }
+
+/* Ranking List */
+.ranking-list { display: flex; flex-direction: column; gap: 15px; margin-top: 30px; }
+.ranking-item {
+    display: flex;
+    align-items: center;
+    background: var(--dark-gray);
+    padding: 15px 30px;
+    border-radius: 8px;
+    border-left: 4px solid var(--gray);
+    transition: all 0.3s;
+}
+.ranking-item:hover { border-left-color: var(--gold); background: #1f1f1f; }
+.ranking-pos { font-family: 'Cinzel', serif; font-size: 2rem; font-weight: bold; width: 60px; color: var(--gold); }
+.ranking-info { flex: 1; }
+.ranking-name { font-size: 1.2rem; font-weight: bold; color: var(--white); }
+.ranking-pts { font-size: 1.5rem; font-weight: bold; color: var(--gold-light); }
+
+.ranking-item:nth-child(1) {
+    background: linear-gradient(90deg, rgba(212,175,55,0.1) 0%, rgba(5,5,5,1) 100%);
+    border-left: 6px solid var(--gold);
+    transform: scale(1.02);
+}
+
+/* Modals */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0; top: 0; width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    backdrop-filter: blur(5px);
+    overflow: auto;
+}
+.modal-content {
+    background-color: var(--dark-gray);
+    margin: 5% auto;
+    padding: 30px;
+    border: 1px solid var(--gold);
+    width: 90%;
+    max-width: 800px;
+    border-radius: 8px;
+    position: relative;
+    animation: zoomIn 0.3s;
+}
+.close-modal {
+    color: var(--gold);
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+@keyframes zoomIn { from {transform: scale(0.9); opacity:0;} to {transform: scale(1); opacity:1;} }
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #000;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .nav-links { display: none; flex-direction: column; position: absolute; top: 60px; left: 0; width: 100%; background: #000; padding: 20px; }
+    .nav-links.show { display: flex; }
+    #mobile-menu-btn { display: block; }
+    .hero h1 { font-size: 3rem; }
+}
+
+/* Novas Páginas */
+.clube-info, .rivalidade-info { margin-top: 20px; padding: 20px; background: rgba(0,0,0,0.5); border: 1px solid var(--gold); border-radius: 8px; }
+.historia p { line-height: 1.6; margin-bottom: 15px; }
+.linha-tempo { list-style: none; padding-left: 0; }
+.linha-tempo li { margin-bottom: 10px; padding-left: 20px; border-left: 2px solid var(--gold); }
+.comparativo { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.comparativo th, .comparativo td { border: 1px solid var(--gold); padding: 10px; text-align: center; }
+.comparativo th { background: var(--gold); color: #000; }
